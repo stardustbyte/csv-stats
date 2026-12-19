@@ -1,5 +1,6 @@
 import csv
 from pathlib import Path
+from decimal import Decimal
 
 DATA = Path("sales.csv")
 OUT = Path("summary.txt")
@@ -14,8 +15,8 @@ def totals_by_dept(rows):
     totals = {}
     for row in rows:
         dept = row["dept"]
-        amount = float(row["amount"])
-        totals[dept] = totals.get(dept, 0.0) + amount
+        amount = Decimal(row["amount"])
+        totals[dept] = totals.get(dept, Decimal("0")) + amount
     return totals
 
 

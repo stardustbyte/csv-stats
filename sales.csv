@@ -1,4 +1,4 @@
-﻿order_id,dept,amount,date
+order_id,dept,amount,date
 1001,appliance,1299.00,2026-12-01
 1002,digital,499.00,2026-12-01
 1003,book,59.90,2026-12-02

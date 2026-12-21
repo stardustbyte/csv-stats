@@ -27,3 +27,5 @@
 ## 技术点
 
 Python 3.12 · csv.DictReader · Decimal 精确计算 · pathlib · f-string 格式化 · Git
+
+-作者：周楠
